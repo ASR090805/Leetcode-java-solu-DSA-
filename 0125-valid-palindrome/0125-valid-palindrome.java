@@ -4,13 +4,13 @@ class Solution {
         int i=0,j=s.length()-1;
         s=s.toLowerCase();
         while(i<j){
-            while(!Character.isLetterOrDigit(s.charAt(i))){
+            if(!Character.isLetterOrDigit(s.charAt(i))){
                 i++;
-                if(i==s.length()) return true;
+                continue;
             }
-            while(!Character.isLetterOrDigit(s.charAt(j)) && j>=0){
+            if(!Character.isLetterOrDigit(s.charAt(j))){
                 j--;
-                if(j==-1) return true;
+                continue;
             }
             if(s.charAt(i)!=s.charAt(j)){
                 return false;
