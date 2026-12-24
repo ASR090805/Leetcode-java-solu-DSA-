@@ -1,18 +1,18 @@
 class Solution {
     public boolean isPalindrome(String s) {
+        if(s==null ) return true;
         int i=0,j=s.length()-1;
+        s=s.toLowerCase();
         while(i<j){
-            char left=s.charAt(i);
-            char right=s.charAt(j);
-            if(!Character.isLetterOrDigit(left)){
+            while(!Character.isLetterOrDigit(s.charAt(i))){
                 i++;
-                continue;
+                if(i==s.length()) return true;
             }
-            if(!Character.isLetterOrDigit(right)){
+            while(!Character.isLetterOrDigit(s.charAt(j)) && j>=0){
                 j--;
-                continue;
+                if(j==-1) return true;
             }
-            if(Character.toLowerCase(left)!=Character.toLowerCase(right)){
+            if(s.charAt(i)!=s.charAt(j)){
                 return false;
             }
             i++;
