@@ -1,7 +1,8 @@
 class Solution {
     public int[] sortedSquares(int[] nums) {
-        int[] res=new int[nums.length];
-        int i=0,j=nums.length-1,k=nums.length-1;
+        int i=0,j=nums.length-1;
+        int[] res= new int[nums.length];
+        int k=nums.length-1;
         while(i<=j){
             if(Math.abs(nums[i])>Math.abs(nums[j])){
                 res[k]=nums[i]*nums[i];
@@ -11,7 +12,7 @@ class Solution {
                 res[k]=nums[j]*nums[j];
                 j--;
             }
-            k--;      
+            k--;
         }
         return res;
     }
