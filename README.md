@@ -50,6 +50,7 @@ all my leetcode solved question in java or c lang
 | [0342-power-of-four](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/0342-power-of-four) |
 | [2409-count-days-spent-together](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/2409-count-days-spent-together) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3894-traffic-signal-color](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -67,6 +68,7 @@ all my leetcode solved question in java or c lang
 | [2409-count-days-spent-together](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/2409-count-days-spent-together) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [3498-reverse-degree-of-a-string](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -83,6 +85,7 @@ all my leetcode solved question in java or c lang
 | [1094-car-pooling](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/1094-car-pooling) |
 | [2326-spiral-matrix-iv](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/2326-spiral-matrix-iv) |
 | [3498-reverse-degree-of-a-string](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
