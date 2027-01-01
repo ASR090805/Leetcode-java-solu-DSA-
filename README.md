@@ -229,6 +229,7 @@ all my leetcode solved question in java or c lang
 | [1346-check-if-n-and-its-double-exist](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2231-largest-number-after-digit-swaps-by-parity](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3169-count-days-without-meetings](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/3169-count-days-without-meetings) |
 ## Greedy
@@ -389,6 +390,7 @@ all my leetcode solved question in java or c lang
 | ------- |
 | [1046-last-stone-weight](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/1046-last-stone-weight) |
 | [1094-car-pooling](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/1094-car-pooling) |
+| [2231-largest-number-after-digit-swaps-by-parity](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
 ## Union-Find
 |  |
 | ------- |
