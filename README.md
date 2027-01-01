@@ -130,6 +130,7 @@ all my leetcode solved question in java or c lang
 | [0941-valid-mountain-array](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/0941-valid-mountain-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/0977-squares-of-a-sorted-array) |
 | [0986-interval-list-intersections](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/0986-interval-list-intersections) |
+| [1046-last-stone-weight](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/1046-last-stone-weight) |
 | [1051-height-checker](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/1051-height-checker) |
 | [1094-car-pooling](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/1094-car-pooling) |
 | [1200-minimum-absolute-difference](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/1200-minimum-absolute-difference) |
@@ -386,6 +387,7 @@ all my leetcode solved question in java or c lang
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [1046-last-stone-weight](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/1046-last-stone-weight) |
 | [1094-car-pooling](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/1094-car-pooling) |
 ## Union-Find
 |  |
