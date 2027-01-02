@@ -64,6 +64,7 @@ all my leetcode solved question in java or c lang
 | [0344-reverse-string](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/0344-reverse-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0680-valid-palindrome-ii](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/0680-valid-palindrome-ii) |
+| [1405-longest-happy-string](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/1405-longest-happy-string) |
 | [1796-second-largest-digit-in-a-string](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/1796-second-largest-digit-in-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -238,6 +239,7 @@ all my leetcode solved question in java or c lang
 | ------- |
 | [0561-array-partition](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/0561-array-partition) |
 | [0680-valid-palindrome-ii](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/0680-valid-palindrome-ii) |
+| [1405-longest-happy-string](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/1405-longest-happy-string) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 ## Hash Table
@@ -392,6 +394,7 @@ all my leetcode solved question in java or c lang
 | ------- |
 | [1046-last-stone-weight](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/1046-last-stone-weight) |
 | [1094-car-pooling](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/1094-car-pooling) |
+| [1405-longest-happy-string](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/1405-longest-happy-string) |
 | [2231-largest-number-after-digit-swaps-by-parity](https://github.com/ASR090805/Leetcode-java-solu-DSA-/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
 ## Union-Find
 |  |
