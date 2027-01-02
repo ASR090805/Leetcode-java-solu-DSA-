@@ -1,16 +1,17 @@
 class Solution {
     public int secondHighest(String s) {
-        PriorityQueue<Character> set = new PriorityQueue<>(Collections.reverseOrder());
+        int lar=-1,sec=-1;
         for(int i=0;i<s.length();i++){
-            if(s.charAt(i)>='0' && s.charAt(i)<='9'){
-                if(!set.contains(s.charAt(i))){
-                set.add(s.charAt(i));
-                }
+            if(s.charAt(i)>='a' && s.charAt(i)<='z') continue;
+            int dig=s.charAt(i)-'0';
+            if(dig>lar) {
+                sec=lar;
+                lar=dig;
+            }
+            else if(lar>dig && dig>sec){
+                sec=dig;
             }
         }
-        if(set.isEmpty() || set.size()==1) return -1;
-        int lar= set.poll()-'0';
-        int sec= set.poll()-'0';
-        return lar!=sec?sec:-1;
+        return sec;
     }
 }
